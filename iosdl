@@ -2,29 +2,127 @@
 
 
 {
-"image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/vtbbank.png",
+"image_url": "https://raw.githubusercontent.com/alexofyou/images/main/pago.jpg",
    "time":"до 15 минут",
-	"sum_one": "от 2 000 до 30 000 грн",
+  "sum_one": "до 25 000 грн",
 "age": "От 18 лет",
  "percent": "0%",
- "url": "https://www.vtb.ru/personal/kredit/nalichnymi/"
+ "url": "https://track-pdlp.com/h/mtk6aff1af28621f?subid=catalog"
 } ,
 
  {
-"image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/renessans.png",   
+"image_url": "https://raw.githubusercontent.com/vipstatustoyou/images/refs/heads/main/tvpoz.png",   
  "time":"до 25 минут",
 "sum_one": "от 1 000 до 100 000 грн",
 "age": "От 18 лет",
- "url": "https://anketa.rencredit.ru/app/credit/site/?utm_referrer=https%3a%2f%2frencredit.ru%2f#anketa"
+ "url": "https://track-pdlp.com/h/mf76a65de542fea5?subid=catalog"
 },
 
  {
-"image_url": "https://raw.githubusercontent.com/vrsstudio/img/refs/heads/main/sovkobank.png",   
- "time":"до 35 минут",
-"sum_one": "от 2 000 до 100 000 грн",
+"image_url": "https://raw.githubusercontent.com/vipstatustoyou/images/refs/heads/main/strf.jpeg",   
+ "time":"до 15 минут",
+"sum_one": "от 1 000 до 30 000 грн",
 "age": "От 18 лет",
- "url": "https://sovcombank.ru/credits/cash"
+ "url": "https://track-pdlp.com/h/mql6757f4e43b6b0?subid=catalog"
 }
-     
+   
+   ,
+
+ {
+"image_url": "https://raw.githubusercontent.com/alexofyou/images/main/sslon.jpg",   
+ "time":"до 15 минут",
+"sum_one": "от 1 000 до 30 000 грн",
+"age": "От 18 лет",
+ "url": "https://tds.pdl-profit.com/h/lk4634872fe15481?subid=catalog"
+} 
+
+,
+
+ {
+"image_url": "https://raw.githubusercontent.com/alexofyou/images/main/egrosh.png",   
+ "time":"до 15 минут",
+"sum_one": "от 1 000 до 100 000 грн",
+"age": "От 18 лет",
+ "url": "https://track-pdlp.com/h/li26450a3e4bdb24?subid=catalog"
+}   
+
+
+,
+
+ {
+"image_url": "https://raw.githubusercontent.com/alexofyou/images/main/sgroshi.png",   
+ "time":"до 15 минут",
+"sum_one": "от 1 000 до 100 000 грн",
+"age": "От 18 лет",
+ "url": "https://track-pdlp.com/h/lk663fa25dccdd8e?subid=catalog"
+}   
+
+
+,
+
+ {
+"image_url": "https://raw.githubusercontent.com/alexofyou/images/main/kassa.png",   
+ "time":"до 15 минут",
+"sum_one": "от 1 000 до 100 000 грн",
+"age": "От 18 лет",
+ "url": "https://track-pdlp.com/h/ler6757f629315a9?subid=catalog"
+}   
+
+
+,
+
+ {
+"image_url": "https://raw.githubusercontent.com/alexofyou/images/main/vveo.png",   
+ "time":"до 15 минут",
+"sum_one": "от 1 000 до 50 000 грн",
+"age": "От 18 лет",
+ "url": "https://tds.pdl-profit.com/h/ldg63cce0581cc25?subid=catalog"
+}   
+
+
+
+,
+
+ {
+"image_url": "https://raw.githubusercontent.com/alexofyou/images/main/tng.png",   
+ "time":"до 15 минут",
+"sum_one": "от 1 000 до 20 000 грн",
+"age": "От 18 лет",
+ "url": "https://tds.pdl-profit.com/h/ltc63d0fac050b4a?subid=catalog"
+}   
+
+
+
+,
+
+ {
+"image_url": "https://raw.githubusercontent.com/alexofyou/images/main/miloo.png",   
+ "time":"до 15 минут",
+"sum_one": "от 1 000 до 20 000 грн",
+"age": "От 18 лет",
+ "url": "https://tds.pdl-profit.com/h/ld4635a970b2969e?subid=catalog"
+}   
+
+,
+
+ {
+"image_url": "https://raw.githubusercontent.com/alexofyou/images/main/selfdit.png",   
+ "time":"до 15 минут",
+"sum_one": "от 1 000 до 20 000 грн",
+"age": "От 18 лет",
+ "url": "https://tds.pdl-profit.com/h/m4u62fa00cda5e05?subid=catalog"
+}   
+
+
+,
+
+ {
+"image_url": "https://raw.githubusercontent.com/alexofyou/images/main/ffones.png",   
+ "time":"до 15 минут",
+"sum_one": "от 1 000 до 20 000 грн",
+"age": "От 18 лет",
+ "url": "https://tds.pdl-profit.com/h/mu566ea98ceaa072?subid=catalog"
+}   
+
 
 ]
