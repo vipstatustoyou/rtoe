@@ -1,0 +1,30 @@
+[
+
+
+{
+"image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/otp-bank327.png",
+   "time":"до 15 минут",
+	"sum_one": "от 2 000 до 30 000 грн",
+"age": "От 18 лет",
+ "percent": "0%",
+ "url": "https://www.otpbank.ru/retail/credits/cash/"
+} ,
+
+ {
+"image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/renessans.png",   
+ "time":"до 25 минут",
+"sum_one": "от 1 000 до 100 000 грн",
+"age": "От 18 лет",
+ "url": "https://anketa.rencredit.ru/app/credit/site/?utm_referrer=https%3a%2f%2frencredit.ru%2f#anketa"
+},
+
+ {
+"image_url": "https://raw.githubusercontent.com/vrsstudio/img/main/raifazen.png",   
+ "time":"до 35 минут",
+"sum_one": "от 2 000 до 100 000 грн",
+"age": "От 18 лет",
+ "url": "https://www.raiffeisen.ru/retail/cards/debit/mir"
+}
+     
+
+]
